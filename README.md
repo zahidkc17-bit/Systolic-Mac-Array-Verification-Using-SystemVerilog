@@ -19,7 +19,7 @@ The design is verified using a robust, class-based SystemVerilog testbench built
 
 ### Testbench Components:
 * Transaction Class: Defines the randomized data items (inputs/weights).
-* Generator & Driver: Utilizes Constrained Random Generation to dynamically calculate parameterized boundary limits, aggressively stressing the 32-bit accumulators.
+* Generator & Driver: Utilizes Constrained Random Generation to dynamically calculate parameterized boundary limits, aggressively stressing the 20-bit accumulators.
 * Monitor & Scoreboard: Captures cycle-accurate pipeline outputs and performs automated checking against a golden reference model.
 
 ### Functional Coverage
